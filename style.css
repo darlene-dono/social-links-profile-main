@@ -1,0 +1,94 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700');
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: hsl(0, 0%, 8%);
+  font-family: 'Inter', sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.card {
+    background-color: hsl(0, 0%, 12%);
+    border-radius: 12px;
+    padding: 2rem;
+    text-align: center;
+    width: 375px;
+      
+}
+
+.card-image {
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 1rem;
+}
+
+.author {
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: hsl(0, 0%, 100%);
+}
+
+.location {
+    color: hsl(75, 94%, 57%);
+    font-size: 0.8rem;
+    margin-top: 0.25rem;
+}
+
+.bio {
+    color: #aaa;
+    font-size: 0.9rem;
+    margin: 1rem 0 1.5rem;
+}
+
+.links {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    font-size: 0.8rem;
+}
+
+.links a {
+    text-decoration: none;
+    color: hsl(0, 0%, 100%);
+    background-color: #333;
+    padding: 0.75rem 0;
+    border-radius: 8px;
+    transition: all 0.2s ease;
+}
+
+.links a:hover {
+    background-color: hsl(75, 94%, 57%);
+    color: #141414;
+    font-weight: 600;
+}
+
+
+/* ✅ Desktop styles (≥1440px) */
+    @media screen and (min-width: 1024px) {
+      body {
+        background-color: hsl(0, 0%, 8%);
+      }
+
+      .card {
+        max-width: 400px;
+        padding: 2.5rem;
+      }
+
+      .card h2 {
+        font-size: 1.5rem;
+      }
+
+      .card .bio {
+        font-size: 1rem;
+      }
+    }
